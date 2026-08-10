@@ -1,3 +1,5 @@
+PLEASE OPEN THE CODE VERSION FOR A BETTER VIEW OF THIS FILE 
+
 ## 📌 Overview
 
 This repository is a curated collection of C programming
