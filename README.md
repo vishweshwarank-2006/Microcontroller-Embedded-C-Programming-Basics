@@ -68,9 +68,7 @@ Advanced C & Systems Programming
 
 # 📂 Project Structure
 
-FOR HOST/
-│
-├── Arrays/
+FOR HOST/Arrays/
 │   ├── Arrays_main.c
 │   ├── Arrays_passing.c
 │   └── arrays_swap.c
